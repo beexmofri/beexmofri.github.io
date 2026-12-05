@@ -1,0 +1,11 @@
+body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; background: #0f2233; color: #e8eef3; line-height: 1.6; }
+main { max-width: 680px; margin: 0 auto; padding: 48px 20px 24px; }
+.avatar { width: 128px; height: 128px; border-radius: 50%; display: block; margin: 0 auto 16px; }
+h1 { margin: 0 0 12px; font-size: 28px; color: #ffd43b; text-align: left; }
+main:has(.avatar) h1, main:has(.avatar) > p { text-align: center; }
+h2 { margin-top: 28px; font-size: 18px; color: #ffd43b; }
+a { color: #8fd3ff; }
+.kecil { color: #9fb3c4; font-size: 14px; margin-top: 0; }
+.tautan a { display: inline-block; margin: 0 10px; padding: 6px 16px; border: 1px solid #8fd3ff; border-radius: 999px; text-decoration: none; }
+code { background: #1c3448; padding: 1px 5px; border-radius: 4px; }
+footer { max-width: 680px; margin: 0 auto; padding: 16px 20px 40px; color: #9fb3c4; font-size: 14px; border-top: 1px solid #1c3448; }
